@@ -1,11 +1,11 @@
 {
     "schemaVersion":  1,
-    "release":  41,
-    "version":  "0.7.5-r10-rel41-mode-recovery-fcee581",
-    "publishedAt":  "2026-11-07T22:16:47.6737813+00:00",
-    "artifactUrl":  "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/app/artifacts/release-00000041.zip",
-    "artifactSha256":  "2dab97e2708e45a37c46a4da2cda25d1c56cad3370c78d8df3093247e2fe7bf8",
-    "artifactSize":  40269239,
-    "title":  "WRN AI Gateway - Default WTW and WRN Claude recovery hotfix",
-    "notes":  "Improves bounded restoration of Default WTW Claude after WRN profile changes, detects partial mode states, strengthens Gateway lifecycle handling and update safeguards. Preserves unrelated Claude configuration and refuses unknown recovery states."
+    "release":  51,
+    "version":  "0.7.10-r51-core01-f576b0310b2a",
+    "publishedAt":  "2026-11-15T15:23:59.9152492+00:00",
+    "artifactUrl":  "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/app/artifacts/release-00000051.zip",
+    "artifactSha256":  "777b4153b8aa1a0b540ec70fdd64a7e78113190cfa045c96142046f06dc656e9",
+    "artifactSize":  40317313,
+    "title":  "WRN AI Gateway R51 core reliability update",
+    "notes":  "Core reliability and Claude mode-switching improvements. Browser connector remains disabled."
 }
