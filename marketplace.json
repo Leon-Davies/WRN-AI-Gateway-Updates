@@ -1,0 +1,17 @@
+{
+  "name": "wrn-client-deck-outline-trial",
+  "owner": {
+    "name": "Willis AI Gateway trial"
+  },
+  "plugins": [
+    {
+      "description": "Turn a supplied briefing into a decision-focused client presentation outline.",
+      "name": "wrn-client-deck-outline-trial",
+      "source": {
+        "sha256": "3a843e6f8cf00e15e8f0c07ea24d8828e28e2ee3f2c5f00bb6a21c5348fb195b",
+        "source": "archive",
+        "url": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/fccb4b4165e6d53dbe4a92d9b08bb1a0af0123fd/plugin.zip"
+      }
+    }
+  ]
+}
