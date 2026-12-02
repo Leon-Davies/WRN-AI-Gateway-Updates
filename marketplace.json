@@ -1,0 +1,17 @@
+{
+  "name": "wrn-native-skill-proof-20261202",
+  "owner": {
+    "name": "WRN Gateway synthetic test"
+  },
+  "plugins": [
+    {
+      "description": "Original synthetic skill used to verify install and removal.",
+      "name": "wrn-native-skill-proof-20261202",
+      "source": {
+        "sha256": "b80be83a46898f91e3336917d0f88a1bc8ad7a105b2440b1ce1d642cd282ac36",
+        "source": "archive",
+        "url": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/refs/heads/proof/skill-native-20261202/plugin.zip"
+      }
+    }
+  ]
+}
