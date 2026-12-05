@@ -1,0 +1,17 @@
+{
+  "name": "gateway-delivery-check",
+  "owner": {
+    "name": "Gateway"
+  },
+  "plugins": [
+    {
+      "name": "colour-list",
+      "description": "Sort a supplied list of colours.",
+      "source": {
+        "source": "archive",
+        "url": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/skills-delivery-check-v1/colour-list-9d243b9772adc6136abd477efa7259727b62feb5332814af20c1f9763050d7ea.zip",
+        "sha256": "9d243b9772adc6136abd477efa7259727b62feb5332814af20c1f9763050d7ea"
+      }
+    }
+  ]
+}
