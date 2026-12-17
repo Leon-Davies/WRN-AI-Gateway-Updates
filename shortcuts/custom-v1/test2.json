@@ -1,0 +1,1 @@
+{"name":"shared-v1-test2","owner":{"name":"Team tools"},"plugins":[{"name":"test2","description":"Use the selected team skill from the local skills connector.","source":{"source":"archive","url":"https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/shortcuts/custom-v1/test2.zip","sha256":"8e6b9d076cf28042354b88fd16fe11af2c88c9f5166986bcfd24d54bcf2801c0"}}]}
