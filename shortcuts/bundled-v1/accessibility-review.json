@@ -1,0 +1,17 @@
+{
+  "name": "bundle-accessibility-review",
+  "owner": {
+    "name": "Library tools"
+  },
+  "plugins": [
+    {
+      "description": "Use the selected accessibility review skill from the local skills connector.",
+      "name": "accessibility-review",
+      "source": {
+        "sha256": "c3c468d7359921e0346e27130aa56b9909b4fc6e1444502e6145e6a99ce41080",
+        "source": "archive",
+        "url": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/shortcuts/bundled-v1/accessibility-review.zip"
+      }
+    }
+  ]
+}

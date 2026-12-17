@@ -1,0 +1,17 @@
+{
+  "name": "bundle-mermaid-sequence-diagrams",
+  "owner": {
+    "name": "Library tools"
+  },
+  "plugins": [
+    {
+      "description": "Use the selected mermaid sequence diagrams skill from the local skills connector.",
+      "name": "mermaid-sequence-diagrams",
+      "source": {
+        "sha256": "84d13bb9aa16beab4bb83b74901d8b0e660dd2c9f3c8117bc38297a12895c9ef",
+        "source": "archive",
+        "url": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/shortcuts/bundled-v1/mermaid-sequence-diagrams.zip"
+      }
+    }
+  ]
+}

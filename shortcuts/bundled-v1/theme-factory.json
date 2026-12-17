@@ -1,0 +1,17 @@
+{
+  "name": "bundle-theme-factory",
+  "owner": {
+    "name": "Library tools"
+  },
+  "plugins": [
+    {
+      "description": "Use the selected theme factory skill from the local skills connector.",
+      "name": "theme-factory",
+      "source": {
+        "sha256": "cc3c40ad84dff08dac5fe3c2a5e8c2d080b3da4aeb6736a1960346627d87c681",
+        "source": "archive",
+        "url": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/shortcuts/bundled-v1/theme-factory.zip"
+      }
+    }
+  ]
+}

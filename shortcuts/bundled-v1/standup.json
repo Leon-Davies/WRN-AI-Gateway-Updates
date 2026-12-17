@@ -1,0 +1,17 @@
+{
+  "name": "bundle-standup",
+  "owner": {
+    "name": "Library tools"
+  },
+  "plugins": [
+    {
+      "description": "Use the selected standup skill from the local skills connector.",
+      "name": "standup",
+      "source": {
+        "sha256": "a48d7cb7eb2d7ee399f2df6c3309178cb45e80d3a811f40f4ae2977abd3947ca",
+        "source": "archive",
+        "url": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/shortcuts/bundled-v1/standup.zip"
+      }
+    }
+  ]
+}

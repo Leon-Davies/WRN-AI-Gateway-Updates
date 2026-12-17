@@ -1,0 +1,17 @@
+{
+  "name": "bundle-tech-debt",
+  "owner": {
+    "name": "Library tools"
+  },
+  "plugins": [
+    {
+      "description": "Use the selected tech debt skill from the local skills connector.",
+      "name": "tech-debt",
+      "source": {
+        "sha256": "294cd56b2e9a97bdeafc9a841c818cd70579b762e672201f1b53d5862cddbdb5",
+        "source": "archive",
+        "url": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/shortcuts/bundled-v1/tech-debt.zip"
+      }
+    }
+  ]
+}

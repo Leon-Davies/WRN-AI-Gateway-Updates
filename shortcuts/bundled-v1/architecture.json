@@ -1,0 +1,17 @@
+{
+  "name": "bundle-architecture",
+  "owner": {
+    "name": "Library tools"
+  },
+  "plugins": [
+    {
+      "description": "Use the selected architecture skill from the local skills connector.",
+      "name": "architecture",
+      "source": {
+        "sha256": "a2c42e1b5d4f990f0fee4252057db5890ccb3d289c4802066837fd16a5ce7d3e",
+        "source": "archive",
+        "url": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/shortcuts/bundled-v1/architecture.zip"
+      }
+    }
+  ]
+}

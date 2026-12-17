@@ -1,0 +1,17 @@
+{
+  "name": "bundle-synthesize-research",
+  "owner": {
+    "name": "Library tools"
+  },
+  "plugins": [
+    {
+      "description": "Use the selected synthesize research skill from the local skills connector.",
+      "name": "synthesize-research",
+      "source": {
+        "sha256": "30d707ce68502050b5b6b4db7d27c18cdc688fd60527f90c8accb6e525b05a54",
+        "source": "archive",
+        "url": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/shortcuts/bundled-v1/synthesize-research.zip"
+      }
+    }
+  ]
+}

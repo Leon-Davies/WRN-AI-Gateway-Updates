@@ -1,0 +1,17 @@
+{
+  "name": "bundle-product-brainstorming",
+  "owner": {
+    "name": "Library tools"
+  },
+  "plugins": [
+    {
+      "description": "Use the selected product brainstorming skill from the local skills connector.",
+      "name": "product-brainstorming",
+      "source": {
+        "sha256": "b8c85b1bb88d9b809afb2ca1bdca1f82f6607fa8147fa2f7464f28f25289710a",
+        "source": "archive",
+        "url": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/shortcuts/bundled-v1/product-brainstorming.zip"
+      }
+    }
+  ]
+}

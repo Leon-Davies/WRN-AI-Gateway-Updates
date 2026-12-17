@@ -1,0 +1,17 @@
+{
+  "name": "bundle-naming-analyzer",
+  "owner": {
+    "name": "Library tools"
+  },
+  "plugins": [
+    {
+      "description": "Use the selected naming analyzer skill from the local skills connector.",
+      "name": "naming-analyzer",
+      "source": {
+        "sha256": "fc946d04db768f5d541d7b38c0320d16c0b4e6c132eee18f513a5cad4b7eba09",
+        "source": "archive",
+        "url": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/shortcuts/bundled-v1/naming-analyzer.zip"
+      }
+    }
+  ]
+}

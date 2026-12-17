@@ -1,0 +1,17 @@
+{
+  "name": "bundle-science-sketch",
+  "owner": {
+    "name": "Library tools"
+  },
+  "plugins": [
+    {
+      "description": "Use the selected science sketch skill from the local skills connector.",
+      "name": "science-sketch",
+      "source": {
+        "sha256": "8e2dc0c9f9e8170b0f2d8e498f947bf3d9f0816a561329919c62a089513370f0",
+        "source": "archive",
+        "url": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/shortcuts/bundled-v1/science-sketch.zip"
+      }
+    }
+  ]
+}

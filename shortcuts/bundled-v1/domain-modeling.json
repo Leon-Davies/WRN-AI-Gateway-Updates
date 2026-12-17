@@ -1,0 +1,17 @@
+{
+  "name": "bundle-domain-modeling",
+  "owner": {
+    "name": "Library tools"
+  },
+  "plugins": [
+    {
+      "description": "Use the selected domain modeling skill from the local skills connector.",
+      "name": "domain-modeling",
+      "source": {
+        "sha256": "8d837a088a9fc23712491023164f80e6d6dc619e224bfb5ee1c9fcb5d0cbb996",
+        "source": "archive",
+        "url": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/shortcuts/bundled-v1/domain-modeling.zip"
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "bundle-process-optimization",
+  "owner": {
+    "name": "Library tools"
+  },
+  "plugins": [
+    {
+      "description": "Use the selected process optimization skill from the local skills connector.",
+      "name": "process-optimization",
+      "source": {
+        "sha256": "ab563740e5de93a588e76dcd58f15e31dfb882ca82709dad64d93238358bb4d9",
+        "source": "archive",
+        "url": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/shortcuts/bundled-v1/process-optimization.zip"
+      }
+    }
+  ]
+}

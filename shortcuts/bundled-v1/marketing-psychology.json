@@ -1,0 +1,17 @@
+{
+  "name": "bundle-marketing-psychology",
+  "owner": {
+    "name": "Library tools"
+  },
+  "plugins": [
+    {
+      "description": "Use the selected marketing psychology skill from the local skills connector.",
+      "name": "marketing-psychology",
+      "source": {
+        "sha256": "b64352e4cb3b7a7fa034893e85c73a6fdad60ef6ddee3bfc81f97bae252d7c8d",
+        "source": "archive",
+        "url": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/shortcuts/bundled-v1/marketing-psychology.zip"
+      }
+    }
+  ]
+}

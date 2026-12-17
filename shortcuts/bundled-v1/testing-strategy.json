@@ -1,0 +1,17 @@
+{
+  "name": "bundle-testing-strategy",
+  "owner": {
+    "name": "Library tools"
+  },
+  "plugins": [
+    {
+      "description": "Use the selected testing strategy skill from the local skills connector.",
+      "name": "testing-strategy",
+      "source": {
+        "sha256": "e247665ab5e6a470d355e25c95068736a22e4755fedfee09ce4d6eb015ecbd31",
+        "source": "archive",
+        "url": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/shortcuts/bundled-v1/testing-strategy.zip"
+      }
+    }
+  ]
+}

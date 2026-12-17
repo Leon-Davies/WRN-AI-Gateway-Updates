@@ -1,0 +1,17 @@
+{
+  "name": "bundle-writing-plans",
+  "owner": {
+    "name": "Library tools"
+  },
+  "plugins": [
+    {
+      "description": "Use the selected writing plans skill from the local skills connector.",
+      "name": "writing-plans",
+      "source": {
+        "sha256": "3464d20d97678dee029e51283eb82e311c29a037a45300da5ee8b0d505c92fa7",
+        "source": "archive",
+        "url": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/shortcuts/bundled-v1/writing-plans.zip"
+      }
+    }
+  ]
+}

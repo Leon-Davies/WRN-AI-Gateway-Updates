@@ -1,0 +1,17 @@
+{
+  "name": "bundle-client-deck-outline",
+  "owner": {
+    "name": "Library tools"
+  },
+  "plugins": [
+    {
+      "description": "Use the selected client deck outline skill from the local skills connector.",
+      "name": "client-deck-outline",
+      "source": {
+        "sha256": "d151e27741feef21a727f824122777872e20fcf97a52f0f3f94401bad7cedbe8",
+        "source": "archive",
+        "url": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/shortcuts/bundled-v1/client-deck-outline.zip"
+      }
+    }
+  ]
+}

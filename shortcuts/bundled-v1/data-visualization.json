@@ -1,0 +1,17 @@
+{
+  "name": "bundle-data-visualization",
+  "owner": {
+    "name": "Library tools"
+  },
+  "plugins": [
+    {
+      "description": "Use the selected data visualization skill from the local skills connector.",
+      "name": "data-visualization",
+      "source": {
+        "sha256": "d3474d821c2bb97dc5f6d22258ef54919ac00e9dd117673563b04d3fe0696987",
+        "source": "archive",
+        "url": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/shortcuts/bundled-v1/data-visualization.zip"
+      }
+    }
+  ]
+}

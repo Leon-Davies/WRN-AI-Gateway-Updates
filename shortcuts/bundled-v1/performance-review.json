@@ -1,0 +1,17 @@
+{
+  "name": "bundle-performance-review",
+  "owner": {
+    "name": "Library tools"
+  },
+  "plugins": [
+    {
+      "description": "Use the selected performance review skill from the local skills connector.",
+      "name": "performance-review",
+      "source": {
+        "sha256": "d79048f4d4bd21c85340f5da7e33aff04a40bbe81a1c50b7d8a7970349d77b0d",
+        "source": "archive",
+        "url": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/shortcuts/bundled-v1/performance-review.zip"
+      }
+    }
+  ]
+}

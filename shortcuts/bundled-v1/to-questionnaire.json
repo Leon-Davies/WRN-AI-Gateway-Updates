@@ -1,0 +1,17 @@
+{
+  "name": "bundle-to-questionnaire",
+  "owner": {
+    "name": "Library tools"
+  },
+  "plugins": [
+    {
+      "description": "Use the selected to questionnaire skill from the local skills connector.",
+      "name": "to-questionnaire",
+      "source": {
+        "sha256": "feb399768bd74ecf6df221e7e84591253632bc9c77f7b4f0a35e199ed4a7e1a1",
+        "source": "archive",
+        "url": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/shortcuts/bundled-v1/to-questionnaire.zip"
+      }
+    }
+  ]
+}

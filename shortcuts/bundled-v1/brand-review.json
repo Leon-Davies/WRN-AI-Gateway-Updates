@@ -1,0 +1,17 @@
+{
+  "name": "bundle-brand-review",
+  "owner": {
+    "name": "Library tools"
+  },
+  "plugins": [
+    {
+      "description": "Use the selected brand review skill from the local skills connector.",
+      "name": "brand-review",
+      "source": {
+        "sha256": "10b8f974ee0eca24606e2647b1d68341d0f517f103415cc5b60d9929f6b34119",
+        "source": "archive",
+        "url": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/shortcuts/bundled-v1/brand-review.zip"
+      }
+    }
+  ]
+}

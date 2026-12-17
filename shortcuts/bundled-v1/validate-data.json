@@ -1,0 +1,17 @@
+{
+  "name": "bundle-validate-data",
+  "owner": {
+    "name": "Library tools"
+  },
+  "plugins": [
+    {
+      "description": "Use the selected validate data skill from the local skills connector.",
+      "name": "validate-data",
+      "source": {
+        "sha256": "cc8616722ac41edbbeef51453bdfe86d39bb639841e014e4f0e4d74812e3c58d",
+        "source": "archive",
+        "url": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/shortcuts/bundled-v1/validate-data.zip"
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "bundle-process-doc",
+  "owner": {
+    "name": "Library tools"
+  },
+  "plugins": [
+    {
+      "description": "Use the selected process doc skill from the local skills connector.",
+      "name": "process-doc",
+      "source": {
+        "sha256": "2207462a4f2ed8c90f73c10dd0f3e5f73fd8742178c0e96999526f47680bc55a",
+        "source": "archive",
+        "url": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/shortcuts/bundled-v1/process-doc.zip"
+      }
+    }
+  ]
+}

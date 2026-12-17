@@ -1,0 +1,17 @@
+{
+  "name": "bundle-incident-response",
+  "owner": {
+    "name": "Library tools"
+  },
+  "plugins": [
+    {
+      "description": "Use the selected incident response skill from the local skills connector.",
+      "name": "incident-response",
+      "source": {
+        "sha256": "4e24f7d5e5d6a8df964c4c86a0ee2338cf4da0f5878d42fd929f65ed5cf06b39",
+        "source": "archive",
+        "url": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/shortcuts/bundled-v1/incident-response.zip"
+      }
+    }
+  ]
+}

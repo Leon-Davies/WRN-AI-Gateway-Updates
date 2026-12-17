@@ -1,0 +1,17 @@
+{
+  "name": "bundle-climate-stripes",
+  "owner": {
+    "name": "Library tools"
+  },
+  "plugins": [
+    {
+      "description": "Use the selected climate stripes skill from the local skills connector.",
+      "name": "climate-stripes",
+      "source": {
+        "sha256": "77159f7e3821aaa0805cccbf9110ccea38b7624f1bb60ebb0108736f8a3d9d1e",
+        "source": "archive",
+        "url": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/shortcuts/bundled-v1/climate-stripes.zip"
+      }
+    }
+  ]
+}
