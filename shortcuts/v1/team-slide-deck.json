@@ -1,0 +1,17 @@
+{
+  "name": "shortcuts-team-slide-deck",
+  "owner": {
+    "name": "Team tools"
+  },
+  "plugins": [
+    {
+      "description": "Create a short slide deck with the selected slide deck skill.",
+      "name": "team-slide-deck",
+      "source": {
+        "sha256": "a6ad9b2b239168a55057291acf6862586f3cf6b0e99b5416587190f8a67c27fe",
+        "source": "archive",
+        "url": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/shortcuts/v1/team-slide-deck-1.0.0.zip"
+      }
+    }
+  ]
+}

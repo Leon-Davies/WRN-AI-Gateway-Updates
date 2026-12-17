@@ -1,0 +1,17 @@
+{
+  "name": "shortcuts-team-website",
+  "owner": {
+    "name": "Team tools"
+  },
+  "plugins": [
+    {
+      "description": "Build a website with the selected website skill.",
+      "name": "team-website",
+      "source": {
+        "sha256": "f9aec682ae07c6554d180f810ffeafeebdfb417657d20ff62499dc30a4a2f61d",
+        "source": "archive",
+        "url": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/shortcuts/v1/team-website-1.0.0.zip"
+      }
+    }
+  ]
+}

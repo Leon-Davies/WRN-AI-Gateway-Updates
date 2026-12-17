@@ -1,0 +1,17 @@
+{
+  "name": "shortcuts-team-skill",
+  "owner": {
+    "name": "Team tools"
+  },
+  "plugins": [
+    {
+      "description": "Use another selected team skill by name.",
+      "name": "team-skill",
+      "source": {
+        "sha256": "f4d0f58e4e2fa245c3232f16a770148bed2819145157457b9adc65fde29134e4",
+        "source": "archive",
+        "url": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/shortcuts/v1/team-skill-1.0.0.zip"
+      }
+    }
+  ]
+}
