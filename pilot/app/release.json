@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "release": 81,
-  "version": "0.7.41-r81-pilot3",
-  "publishedAt": "2026-12-18T20:35:13Z",
-  "artifactUrl": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/pilot/app/release-00000081.zip",
-  "artifactSha256": "c40775fbf3f41a3269e89ce454791e1b0275acae212754e2ce7baedd48ecf1e7",
-  "artifactSize": 40455545,
-  "title": "Claude startup and local skills",
-  "notes": "Removes a misleading message when Claude opens slowly. Save your work before installing."
+  "release": 82,
+  "version": "0.7.41-r82-pilot1",
+  "publishedAt": "2026-12-18T21:31:37Z",
+  "artifactUrl": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/pilot/app/release-00000082.zip",
+  "artifactSha256": "1a831d33c662573b1fbbaf9124bbd8be89e0189db0635e1dc5e0801210291761",
+  "artifactSize": 50144638,
+  "title": "Knowledge: PDF pages and scanned text",
+  "notes": "Read PDF pages and English scans, Office tables and TSV files. Check scanned measurements against the original. Save your work before installing."
 }
