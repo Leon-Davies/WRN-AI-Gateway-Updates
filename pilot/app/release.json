@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "release": 81,
+  "version": "0.7.41-r81-pilot3",
+  "publishedAt": "2026-12-18T20:35:13Z",
+  "artifactUrl": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/pilot/app/release-00000081.zip",
+  "artifactSha256": "c40775fbf3f41a3269e89ce454791e1b0275acae212754e2ce7baedd48ecf1e7",
+  "artifactSize": 40455545,
+  "title": "Claude startup and local skills",
+  "notes": "Removes a misleading message when Claude opens slowly. Save your work before installing."
+}
