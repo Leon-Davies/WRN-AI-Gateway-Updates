@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "release": 83,
-  "version": "0.7.41-r83-pilot2",
-  "publishedAt": "2026-12-19T09:44:49Z",
-  "artifactUrl": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/pilot/app/release-00000083.zip",
-  "artifactSha256": "ef9a63c26ecdc4cb2033eccfa5d9d5d8c8cacd00e1d8d46c7095f6821df8677b",
-  "artifactSize": 50149479,
-  "title": "Web search and easier updates",
-  "notes": "Adds integrated web search, focused Browser lookups and automatic preparation for future updates. Save your work and close WRN Browser. Switch to Default Claude, then quit Claude before updating from Pilot 82."
+  "release": 84,
+  "version": "0.7.41-r84-pilot1",
+  "publishedAt": "2026-12-19T14:02:34Z",
+  "artifactUrl": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/pilot/app/release-00000084.zip",
+  "artifactSha256": "38da1caacd7dfe0f4c7afe85eaf015ad47de5498731c277a0f54cd760af91fed",
+  "artifactSize": 50149597,
+  "title": "Read Knowledge files across chats",
+  "notes": "Reopen unchanged documents in new Claude chats without restarting. Gateway still checks document revisions. Save your work before installing."
 }
