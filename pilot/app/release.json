@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "release": 82,
-  "version": "0.7.41-r82-pilot1",
-  "publishedAt": "2026-12-18T21:31:37Z",
-  "artifactUrl": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/pilot/app/release-00000082.zip",
-  "artifactSha256": "1a831d33c662573b1fbbaf9124bbd8be89e0189db0635e1dc5e0801210291761",
-  "artifactSize": 50144638,
-  "title": "Knowledge: PDF pages and scanned text",
-  "notes": "Read PDF pages and English scans, Office tables and TSV files. Check scanned measurements against the original. Save your work before installing."
+  "release": 83,
+  "version": "0.7.41-r83-pilot2",
+  "publishedAt": "2026-12-19T09:44:49Z",
+  "artifactUrl": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/pilot/app/release-00000083.zip",
+  "artifactSha256": "ef9a63c26ecdc4cb2033eccfa5d9d5d8c8cacd00e1d8d46c7095f6821df8677b",
+  "artifactSize": 50149479,
+  "title": "Web search and easier updates",
+  "notes": "Adds integrated web search, focused Browser lookups and automatic preparation for future updates. Save your work and close WRN Browser. Switch to Default Claude, then quit Claude before updating from Pilot 82."
 }
