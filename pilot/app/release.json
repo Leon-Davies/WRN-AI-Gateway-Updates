@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "release": 85,
-  "version": "0.7.41-r85-pilot1",
-  "publishedAt": "2026-12-20T09:22:19Z",
-  "artifactUrl": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/pilot/app/release-00000085.zip",
-  "artifactSha256": "e31b0e5583fb02f02367f22b7af3f4eb094a043d4bba90d0aed8240f94367d8d",
-  "artifactSize": 50157404,
-  "title": "Share websites with embedded images",
-  "notes": "Supported WRN website drafts can now include library photos, credits and artwork in one offline HTML file. Save your work before installing."
+  "release": 86,
+  "version": "0.7.41-r86-pilot1",
+  "publishedAt": "2026-12-20T13:27:26Z",
+  "artifactUrl": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/pilot/app/release-00000086.zip",
+  "artifactSha256": "665093d1e90e789fb038348c32e33924478f2cd633d90e39f17dd32a50ccb7d3",
+  "artifactSize": 50170663,
+  "title": "Create editable PowerPoint briefings",
+  "notes": "Add WRN PowerPoint from the Team Library to enable presentation tools. Gateway helps you find the shared OneDrive folder. Save your work before installing."
 }
