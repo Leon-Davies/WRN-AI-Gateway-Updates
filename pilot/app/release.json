@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "release": 86,
-  "version": "0.7.41-r86-pilot1",
-  "publishedAt": "2026-12-20T13:27:26Z",
-  "artifactUrl": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/pilot/app/release-00000086.zip",
-  "artifactSha256": "665093d1e90e789fb038348c32e33924478f2cd633d90e39f17dd32a50ccb7d3",
-  "artifactSize": 50170663,
-  "title": "Create editable PowerPoint briefings",
-  "notes": "Add WRN PowerPoint from the Team Library to enable presentation tools. Gateway helps you find the shared OneDrive folder. Save your work before installing."
+  "release": 87,
+  "version": "0.7.41-r87-pilot1",
+  "publishedAt": "2026-12-20T16:53:42Z",
+  "artifactUrl": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/pilot/app/release-00000087.zip",
+  "artifactSha256": "570656f753d9c95a159fb3bb072b33f87e5564a07f7a5e4c26612c0f9792f861",
+  "artifactSize": 50173596,
+  "title": "Choose how much your model reasons",
+  "notes": "Choose reasoning levels on supported models, browse a shorter list of skills and manage shared skills in Team Library. Check for model updates after installing."
 }

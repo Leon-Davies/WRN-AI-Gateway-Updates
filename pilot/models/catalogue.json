@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
-  "release": 188,
+  "release": 189,
   "minimumAppVersion": "0.7.19",
-  "publishedAt": "2026-12-18T19:04:59Z",
+  "publishedAt": "2026-12-20T16:15:00Z",
   "defaultModelKey": "sonnet55",
-  "announcement": "Model catalogue refreshed",
+  "announcement": "Model reasoning options",
   "benchmarkSnapshot": "2026-12-16",
   "benchmarkNote": "",
   "models": [
     {
       "maker": "Anthropic",
-      "label": "Claude Sonnet 5.5 (Max)",
+      "label": "Claude Sonnet 5.5",
       "defaultEffort": "max",
       "aaIndex": 55,
       "aaTaskCostUsd": 10.02,
@@ -38,11 +38,18 @@
       "recommended": true,
       "recommendationOrder": 1,
       "workingCostUsdPerMinute": 0.0044,
-      "accent": "#594F72"
+      "accent": "#594F72",
+      "reasoningLevels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ]
     },
     {
       "maker": "OpenAI",
-      "label": "GPT-6.2 Sol (Max)",
+      "label": "GPT-6.2 Sol",
       "defaultEffort": "max",
       "aaIndex": 57,
       "aaTaskCostUsd": 1.01,
@@ -70,11 +77,18 @@
       "recommended": false,
       "recommendationOrder": 2,
       "workingCostUsdPerMinute": 0.004,
-      "accent": "#594F72"
+      "accent": "#594F72",
+      "reasoningLevels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ]
     },
     {
       "maker": "OpenAI",
-      "label": "GPT-6.3 Astra (Max)",
+      "label": "GPT-6.3 Astra",
       "defaultEffort": "max",
       "aaIndex": 64,
       "aaTaskCostUsd": 6.13,
@@ -102,11 +116,18 @@
       "recommended": false,
       "recommendationOrder": 3,
       "workingCostUsdPerMinute": 0.016,
-      "accent": "#594F72"
+      "accent": "#594F72",
+      "reasoningLevels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ]
     },
     {
       "maker": "Anthropic",
-      "label": "Claude Haiku 5.5 (Max)",
+      "label": "Claude Haiku 5.5",
       "defaultEffort": "max",
       "aaIndex": 37,
       "aaTaskCostUsd": 1.87,
@@ -134,11 +155,18 @@
       "recommended": false,
       "recommendationOrder": 0,
       "workingCostUsdPerMinute": 0.00022,
-      "accent": "#594F72"
+      "accent": "#594F72",
+      "reasoningLevels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ]
     },
     {
       "maker": "Anthropic",
-      "label": "Claude Opus 5.5 (Max)",
+      "label": "Claude Opus 5.5",
       "defaultEffort": "max",
       "aaIndex": 59,
       "aaTaskCostUsd": 10.04,
@@ -166,11 +194,18 @@
       "recommended": false,
       "recommendationOrder": 0,
       "workingCostUsdPerMinute": 0.0088,
-      "accent": "#594F72"
+      "accent": "#594F72",
+      "reasoningLevels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ]
     },
     {
       "maker": "OpenAI",
-      "label": "GPT-6.1 Sol (Max)",
+      "label": "GPT-6.1 Sol",
       "defaultEffort": "max",
       "aaIndex": 55,
       "aaTaskCostUsd": 1.46,
@@ -198,11 +233,19 @@
       "recommended": false,
       "recommendationOrder": 0,
       "workingCostUsdPerMinute": 0.0048,
-      "accent": "#594F72"
+      "accent": "#594F72",
+      "reasoningLevels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "galleryVisible": false
     },
     {
       "maker": "OpenAI",
-      "label": "GPT-6 Luna (Max)",
+      "label": "GPT-6 Luna",
       "defaultEffort": "max",
       "aaIndex": 28,
       "aaTaskCostUsd": 0.2,
@@ -230,11 +273,18 @@
       "recommended": false,
       "recommendationOrder": 0,
       "workingCostUsdPerMinute": 0.00024,
-      "accent": "#594F72"
+      "accent": "#594F72",
+      "reasoningLevels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ]
     },
     {
       "maker": "OpenAI",
-      "label": "GPT-6.1 Terra (Max)",
+      "label": "GPT-6.1 Terra",
       "defaultEffort": "max",
       "aaIndex": 51,
       "aaTaskCostUsd": 0.96,
@@ -262,7 +312,14 @@
       "recommended": false,
       "recommendationOrder": 0,
       "workingCostUsdPerMinute": 0.0024,
-      "accent": "#594F72"
+      "accent": "#594F72",
+      "reasoningLevels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ]
     },
     {
       "maker": "Mistral AI",
@@ -298,7 +355,7 @@
     },
     {
       "maker": "Z.ai",
-      "label": "GLM-5.3 Flash (Max)",
+      "label": "GLM-5.3 Flash",
       "defaultEffort": "max",
       "aaIndex": 28,
       "aaTaskCostUsd": 0.58,
@@ -326,7 +383,12 @@
       "recommended": false,
       "recommendationOrder": 0,
       "workingCostUsdPerMinute": 0.00023,
-      "accent": "#594F72"
+      "accent": "#594F72",
+      "reasoningLevels": [
+        "low",
+        "high",
+        "max"
+      ]
     },
     {
       "maker": "Amazon",
@@ -358,7 +420,8 @@
       "recommended": false,
       "recommendationOrder": 0,
       "workingCostUsdPerMinute": 0.0010054,
-      "accent": "#594F72"
+      "accent": "#594F72",
+      "galleryVisible": false
     },
     {
       "maker": "DeepSeek",
@@ -373,14 +436,14 @@
       "aaEffort": "max",
       "initial": "D",
       "status": "trial-global",
-      "pickerVisible": true,
+      "pickerVisible": false,
       "description": "Live trial. Use synthetic inputs only. Coding, document searches and multi-step tool use.",
       "goodFor": "Coding, document searches and multi-step tool use",
-      "limitations": "Global entry point. Processing may occur outside Europe.",
+      "limitations": "On hold. The previously approved ZDR route is unavailable.",
       "key": "trial09",
       "claudeAlias": "claude-wrn-trial09",
       "upstreamModel": "deepseek/deepseek-v4.1-flash-1214",
-      "visible": true,
+      "visible": false,
       "approvedEndpoint": "doubleword/fp4/us",
       "workCategory": "research",
       "zdrRequired": true,
@@ -394,7 +457,7 @@
     },
     {
       "maker": "Moonshot AI",
-      "label": "Kimi K3.1 Pro (Max)",
+      "label": "Kimi K3.1 Pro",
       "aaIndex": 47,
       "aaTaskCostUsd": 3.68,
       "tagline": "Open weights · Long documents and images",
@@ -422,7 +485,12 @@
       "recommended": false,
       "recommendationOrder": 0,
       "workingCostUsdPerMinute": 0.0029,
-      "accent": "#594F72"
+      "accent": "#594F72",
+      "reasoningLevels": [
+        "low",
+        "high",
+        "max"
+      ]
     },
     {
       "maker": "Mistral AI",
@@ -458,7 +526,7 @@
     },
     {
       "maker": "Z.ai",
-      "label": "GLM-5.3 (Max)",
+      "label": "GLM-5.3",
       "aaIndex": 32,
       "aaTaskCostUsd": 5.01,
       "tagline": "Open weights · Structured reasoning",
@@ -486,11 +554,17 @@
       "recommended": false,
       "recommendationOrder": 0,
       "workingCostUsdPerMinute": 0.001333,
-      "accent": "#594F72"
+      "accent": "#594F72",
+      "reasoningLevels": [
+        "low",
+        "high",
+        "max"
+      ],
+      "galleryVisible": false
     },
     {
       "maker": "DeepSeek",
-      "label": "DeepSeek V4.1 Flash 1017 (Max)",
+      "label": "DeepSeek V4.1 Flash 1017",
       "aaIndex": 32,
       "aaTaskCostUsd": 0.6,
       "tagline": "Open weights · Low-cost reasoning",
@@ -518,7 +592,12 @@
       "recommended": false,
       "recommendationOrder": 0,
       "workingCostUsdPerMinute": 0.000335,
-      "accent": "#594F72"
+      "accent": "#594F72",
+      "reasoningLevels": [
+        "low",
+        "high",
+        "max"
+      ]
     },
     {
       "maker": "Moonshot AI",
@@ -582,11 +661,12 @@
       "recommended": false,
       "recommendationOrder": 0,
       "workingCostUsdPerMinute": 0.00189,
-      "accent": "#594F72"
+      "accent": "#594F72",
+      "galleryVisible": false
     },
     {
       "maker": "Meta",
-      "label": "Muse Spark Open (Xhigh)",
+      "label": "Muse Spark Open",
       "defaultEffort": "xhigh",
       "aaIndex": 25,
       "aaTaskCostUsd": 1.77,
@@ -614,7 +694,14 @@
       "recommended": false,
       "recommendationOrder": 0,
       "workingCostUsdPerMinute": 0.0021,
-      "accent": "#594F72"
+      "accent": "#594F72",
+      "reasoningLevels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh"
+      ],
+      "galleryVisible": false
     },
     {
       "maker": "Meta",
@@ -646,11 +733,12 @@
       "recommended": false,
       "recommendationOrder": 0,
       "workingCostUsdPerMinute": 0.00055,
-      "accent": "#594F72"
+      "accent": "#594F72",
+      "galleryVisible": false
     },
     {
       "maker": "xAI",
-      "label": "Grok 4.7 (Xhigh)",
+      "label": "Grok 4.7",
       "defaultEffort": "xhigh",
       "aaIndex": 35,
       "aaTaskCostUsd": 12.43,
@@ -678,11 +766,18 @@
       "recommended": false,
       "recommendationOrder": 0,
       "workingCostUsdPerMinute": 0.0032,
-      "accent": "#594F72"
+      "accent": "#594F72",
+      "reasoningLevels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh"
+      ],
+      "galleryVisible": false
     },
     {
       "maker": "Alibaba",
-      "label": "Qwen4 35B A3B (Xhigh)",
+      "label": "Qwen4 35B A3B",
       "defaultEffort": "xhigh",
       "aaIndex": 25,
       "aaTaskCostUsd": 0.55,
@@ -710,7 +805,12 @@
       "recommended": false,
       "recommendationOrder": 0,
       "workingCostUsdPerMinute": 0.000132,
-      "accent": "#594F72"
+      "accent": "#594F72",
+      "reasoningLevels": [
+        "low",
+        "high",
+        "xhigh"
+      ]
     },
     {
       "maker": "Google",
@@ -746,7 +846,7 @@
     },
     {
       "maker": "MiniMax",
-      "label": "MiniMax M3.1 Flash (Max)",
+      "label": "MiniMax M3.1 Flash",
       "defaultEffort": "max",
       "aaIndex": 29,
       "aaTaskCostUsd": 0.49,
@@ -774,11 +874,18 @@
       "recommended": false,
       "recommendationOrder": 0,
       "workingCostUsdPerMinute": 0.000224,
-      "accent": "#594F72"
+      "accent": "#594F72",
+      "reasoningLevels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ]
     },
     {
       "maker": "Z.ai",
-      "label": "GLM-5.4 (Max)",
+      "label": "GLM-5.4",
       "aaIndex": 42,
       "aaTaskCostUsd": 5.08,
       "tagline": "Open weights · Structured reasoning",
@@ -806,7 +913,12 @@
       "recommended": false,
       "recommendationOrder": 0,
       "workingCostUsdPerMinute": 0.002508,
-      "accent": "#594F72"
+      "accent": "#594F72",
+      "reasoningLevels": [
+        "low",
+        "high",
+        "max"
+      ]
     },
     {
       "maker": "Anthropic",
@@ -875,9 +987,9 @@
   ],
   "changelog": [
     {
-      "date": "2026-12-18",
-      "title": "Model updates",
-      "body": "Gateway checks for updated model lists automatically. Your current model choices stay selected."
+      "date": "2026-12-20",
+      "title": "Reasoning choices",
+      "body": "Choose reasoning in Models on the updated Gateway. Existing model selections are preserved."
     }
   ]
 }
