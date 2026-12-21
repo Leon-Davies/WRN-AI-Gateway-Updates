@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "release": 94,
-  "version": "0.7.41-r94-pilot1",
-  "publishedAt": "2026-12-21T07:00:37Z",
-  "artifactUrl": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/pilot/app/release-00000094.zip",
-  "artifactSha256": "5f0c953c408369bf45bd9452f79af21cb44be4559b8ce55707b51f46d3de0cb2",
-  "artifactSize": 50193546,
-  "title": "Simpler quota display on Home",
-  "notes": "Home shows your remaining quota without a low-balance banner. The amount refreshes automatically. You will still see a message if a limit is reached or the key expires."
+  "release": 97,
+  "version": "0.7.41-r97-pilot1",
+  "publishedAt": "2026-12-21T15:53:04Z",
+  "artifactUrl": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/pilot/app/release-00000097.zip",
+  "artifactSha256": "a244f79112e0221571d679d1d7e28a35f876d2a226547beb30f2e64287d53c23",
+  "artifactSize": 49964930,
+  "title": "Check your WRN Knowledge connection",
+  "notes": "Test access to your shared folder in Connectors. This update improves compatibility with Claude and helps apply skills that use WRN Knowledge."
 }
