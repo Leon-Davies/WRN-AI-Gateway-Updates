@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "release": 97,
-  "version": "0.7.41-r97-pilot1",
-  "publishedAt": "2026-12-21T15:53:04Z",
-  "artifactUrl": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/pilot/app/release-00000097.zip",
-  "artifactSha256": "a244f79112e0221571d679d1d7e28a35f876d2a226547beb30f2e64287d53c23",
-  "artifactSize": 49964930,
-  "title": "Check your WRN Knowledge connection",
-  "notes": "Test access to your shared folder in Connectors. This update improves compatibility with Claude and helps apply skills that use WRN Knowledge."
+  "release": 98,
+  "version": "0.7.41-r98-pilot1",
+  "publishedAt": "2026-12-22T08:51:05Z",
+  "artifactUrl": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/pilot/app/release-00000098.zip",
+  "artifactSha256": "d01a6720e968bd8688e1dfd78f912fe3333f42dbf05d8885e26f7b86ae56a9c7",
+  "artifactSize": 49965126,
+  "title": "Repair your local Gateway connection",
+  "notes": "Repair Willis connection can restart a stopped Gateway when Claude has protected your local sign-in details. Your settings, skills and shared folder stay in place."
 }
