@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "release": 98,
-  "version": "0.7.41-r98-pilot1",
-  "publishedAt": "2026-12-22T08:51:05Z",
-  "artifactUrl": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/pilot/app/release-00000098.zip",
-  "artifactSha256": "d01a6720e968bd8688e1dfd78f912fe3333f42dbf05d8885e26f7b86ae56a9c7",
-  "artifactSize": 49965126,
-  "title": "Repair your local Gateway connection",
-  "notes": "Repair Willis connection can restart a stopped Gateway when Claude has protected your local sign-in details. Your settings, skills and shared folder stay in place."
+  "release": 99,
+  "version": "0.7.41-r99-pilot2",
+  "publishedAt": "2026-12-23T13:05:18Z",
+  "artifactUrl": "https://raw.githubusercontent.com/Leon-Davies/WRN-AI-Gateway-Updates/main/pilot/app/release-00000099.zip",
+  "artifactSha256": "62f598a53e5039ece434995b361c65b7753a8f10315360765cd663c0c550b0c4",
+  "artifactSize": 49968625,
+  "title": "Automatic connection recovery",
+  "notes": "Gateway checks your local connection when you open it and when Windows wakes or unlocks with Gateway open. It can start a stopped connection and replace a Windows-reserved port when Claude is closed. Standard Astra choices start with Medium."
 }
